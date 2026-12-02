@@ -169,10 +169,10 @@ Jarvis uses Valve's official Game State Integration, public match statistics fro
 
 ## Say thanks
 
-Jarvis is free, and stays free. If it helps your games, you can thank the developer on Patreon.
+Jarvis is free, and stays free. If it helps your games, you can thank the developer on Donatello.
 
 <p align="center">
-  <a href="https://patreon.com/JarvisDota2"><img src="assets/patreon.png" alt="Jarvis is free, and stays free. Say thanks on Patreon" width="100%"></a>
+  <a href="https://donatello.to/JarvisDota2"><img src="assets/donatello.png" alt="Jarvis is free, and stays free. Say thanks on Donatello" width="100%"></a>
 </p>
 
 ## About this repository
