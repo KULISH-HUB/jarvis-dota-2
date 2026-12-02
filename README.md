@@ -147,7 +147,7 @@ Tested on Windows 11. When a new version is out, Jarvis offers it when it starts
 
 ## Your data stays yours
 
-- **A Jarvis account.** It keeps your nickname, progress, friends, Bazaar listings and chat messages (a day) on our server, so they survive a new PC. The app lists exactly what it keeps, and one button deletes it all.
+- **A Jarvis account.** It keeps your nickname, progress, friends, Bazaar listings, chat messages (a day) and your best mini-game warm-up of the week on our server, so they survive a new PC. The app lists exactly what it keeps, and one button deletes it all.
 - **No keys inside.** Jarvis ships with no API keys.
 - **Your own STRATZ token.** At first start Jarvis asks for your own free token. Windows encrypts it on your PC, and it is only ever sent to STRATZ.
 - **The rest stays on your PC.** Match recordings, reports and settings never leave your computer. Besides our server, Jarvis talks only to Valve's image servers for pictures, to OpenDota and STRATZ for public match data, to Steam for your public inventory and market prices when you use the Bazaar, and to our own site to check for new versions.
