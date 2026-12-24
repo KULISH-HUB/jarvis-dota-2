@@ -45,7 +45,7 @@ After every game Jarvis gives it a **score from 0 to 100** and shows what it is 
   <img src="assets/heroes.jpg" alt="Heroes: a hero's build from the pros' games, the order of skills, talents on the sides Dota shows them, starting items, items for each part of the game and neutral items" width="100%">
 </p>
 
-A build for **every hero in every position**, from the pros' games: what to max first, talents, what to start with, items for the lane, the middle and the late game, neutral items. Prices, recipes, talents and neutral tiers already follow patch 7.42; the builds catch up once there are enough 7.42 games.
+A build for **every hero in every position**, from the pros' games: what to max first, talents, what to start with, items for the lane, the middle and the late game, neutral items. Most builds now come from patch 7.42 games; a hero the pros rarely pick still shows the previous patch, and the new hero Bex & Bogg has a build from strong players (Divine and above) until the pros play him.
 
 - **Pros or your rank:** switch to My rank to see what players of your rank build, and when. It uses your own STRATZ token.
 - **Mid-game:** in a match the page turns to your hero and shows what you already have and what to buy next. Ctrl+Shift+B opens it during a draft or a match.
