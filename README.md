@@ -21,6 +21,22 @@
   <img src="assets/in-game.jpg" alt="Jarvis in a Dota 2 match: your chance to win under the score, goals for this game on the left, your numbers against your rank beside Dota's own, enemy ultimates and buybacks under the portraits, timers, what Jarvis just said, and the item card beside the gold" width="100%">
 </p>
 
+## Your party's Jarvis work together
+
+> [!NOTE]
+> **Jarvis Link is in beta testing.** Access is by request: message the developer on [Discord](https://discord.gg/xDRNshPtt7) or [Telegram](https://t.me/JarvisDota2Bot). Everyone who links needs access, so your friends have to ask too.
+
+<p align="center">
+  <img src="assets/link.jpg" alt="Jarvis Link in a match: timers of enemy ultimates and the items seen on enemies under their portraits, some marked as caught by a friend, and a linked friend's ultimate and buyback under their portrait" width="100%">
+</p>
+
+Playing with friends who also have Jarvis? With **Jarvis Link** your Jarvis and theirs share, during the match, what they heard and saw of the enemies.
+
+- **What a friend caught, you know too:** enemy ultimates, used items and cooldowns that only a friend saw or heard show up for you, marked with that friend's colour.
+- **Your friends' big buttons:** under each linked friend's portrait, their ultimate and buyback.
+- **Two to five of you:** turn it on in the Friends tab with each friend; for the whole party, everyone with everyone. In the match a Playing together card links you, or the first ward you both see placed does it by itself.
+- **Only between allies:** Jarvis checks you are on one team before a word passes, and what passes is only what an ally could see or hear in the game themselves.
+
 ## A coach who reviews every game
 
 <p align="center">
@@ -49,6 +65,8 @@ A build for **every hero in every position**, from the pros' games: what to max 
 
 - **Pros or your rank:** switch to My rank to see what players of your rank build, and when. It uses your own STRATZ token.
 - **Mid-game:** in a match the page turns to your hero and shows what you already have and what to buy next. Ctrl+Shift+B opens it during a draft or a match.
+- **What the patch changed, and the game's own tips:** a hero's page shows what the latest patch changed for that hero and Dota's own short hints about them. Jarvis reads both from the Dota on your PC, so they are there as soon as the game updates.
+- **A new hero from day one:** it shows up at once with Valve's own build from your Dota, labelled so, until a build from the pros' games takes its place.
 
 ## What is strong right now
 
@@ -92,8 +110,9 @@ The **Meta** tab shows who wins most in ranked games right now: the six stronges
 
 ## In the match
 
-- **A voice in your ear:** runes, Roshan and the Tormentor with what they dropped, stacks on the second of the camp you stand by, pulls, lotuses, wisdom shrines, glyphs, enemy buybacks, outposts, said in time to act, with Turbo's own timers in Turbo. Voice, a short sound or nothing: you choose for each cue, and for each position if you like.
-- **A farm route:** Ctrl+Shift+F draws a thread on your minimap through the three best camps and waves nearby, with the walking time to each. It learns how fast you clear, shows when a cleared camp comes back, and hides in a fight.
+- **A voice in your ear:** runes, Roshan and the Tormentor with what they dropped, stacks on the second of the camp you stand by, pulls, lotuses, wisdom shrines, glyphs, enemy buybacks, outposts, a Smoke back in your team's shop, said in time to act, with Turbo's own timers in Turbo. Voice, a short sound or nothing: you choose for each cue, and for each position if you like. Pick who speaks: the standard Jarvis or one of four new voices (those speak Ukrainian).
+- **A countdown on the minimap:** when Jarvis warns you about a rune, a lotus, a wisdom shrine, Roshan or the Tormentor, an amber ring at that place on your minimap melts down to the second.
+- **A farm route:** Ctrl+Shift+F draws a thread on your minimap through the three best stops nearby, jungle camps and creep waves alike, with the walking time to each. It weighs where your wave stands and when the enemy's next one arrives, learns how fast you clear, shows when a cleared camp comes back, and hides in a fight.
 - **Dota's own tips, spoken:** too much gold, an unspent skill point, leaving base without buying, standing in a camp, being on the enemy's side with no enemy in sight, mega creeps, and your Dust when someone goes invisible.
 - **Your chance to win:** a thin bar under Dota's score, from the draft, the kills and the clock. Not shown in Turbo, with bots or in a lobby.
 - **You against your rank:** beside Dota's own numbers, your K/D/A, last hits and net worth next to what your rank and the rank above have on this hero at this very minute.
@@ -117,6 +136,8 @@ Every game you have played, for the last week, month, year or all time, ranked o
 | ![Friends](assets/friends.jpg) | ![Career](assets/career.jpg) |
 | **Friends.** Whom you queue with and how often you win together. | **Career.** Your medal over time, records, patches, streaks. |
 
+**Your behavior score:** the home page shows Dota's own conduct summary: the score and how it moved, games without reports, reports and commends, with the earlier summaries kept so you see where it is going. It is read from the game's file on your PC and stays there.
+
 ## Before and after a match
 
 | | |
@@ -130,7 +151,7 @@ Every game you have played, for the last week, month, year or all time, ranked o
   <img src="assets/review.jpg" alt="The match review: your team's chance to win minute by minute with kills and deaths, all ten players with a fair score, and one player's game: why that score, style marks and a line from Jarvis" width="100%">
 </p>
 
-<sub>Real pictures of the app on real games. Nicknames and avatars are replaced with "User-Jarvis", match numbers are left out, and the level on the goals picture is an example. Jarvis's layers hide from screen capture, so the in-game picture is put together: a frame of the game with the layers drawn for its numbers, and sample timers under the portraits.</sub>
+<sub>Real pictures of the app on real games. Nicknames and avatars are replaced with "User-Jarvis", match numbers are left out, and the level on the goals picture is an example. Jarvis's layers hide from screen capture, so the in-game picture is put together: a frame of the game with the layers drawn for its numbers, and sample timers under the portraits. The Jarvis Link picture comes from a test game.</sub>
 
 **Learn from any player:** enter a Friend ID to see where their wards stand, their main heroes, builds and habits. Public data, only for an ID you type yourself.
 
@@ -150,12 +171,13 @@ Tested on Windows 11. When a new version is out, Jarvis offers it when it starts
 - **A Jarvis account.** It keeps your nickname, progress, friends, Bazaar listings, chat messages (a day) and your best mini-game warm-up of the week on our server, so they survive a new PC. The app lists exactly what it keeps, and one button deletes it all.
 - **No keys inside.** Jarvis ships with no API keys.
 - **Your own STRATZ token.** At first start Jarvis asks for your own free token. Windows encrypts it on your PC, and it is only ever sent to STRATZ.
-- **The rest stays on your PC.** Match recordings, reports and settings never leave your computer. Besides our server, Jarvis talks only to Valve's image servers for pictures, to OpenDota and STRATZ for public match data, to Steam for your public inventory and market prices when you use the Bazaar, and to our own site to check for new versions.
-- **Help with testing, if you want to.** One button in the settings packs logs and recent match recordings into an archive on your desktop. You decide whether to send it.
+- **Jarvis Link, only while it is on.** In a match with a linked friend your Jarvis enters a room on our server shared by just the two of you. It tells the room the match number, your side and your hero, then the game clock and where your team's heroes and wards stand on the minimap (that is how the room checks you are allies), and passes your friend's Jarvis what it heard and saw of the enemies, plus your own ultimate, buyback and the items you just used. Nothing of a game is stored on the server. One switch in the settings turns the link off altogether.
+- **The rest stays on your PC.** Match recordings, reports, settings and Dota's conduct summary never leave your computer. Besides our server, Jarvis talks only to Valve's image servers for pictures, to OpenDota and STRATZ for public match data, to Steam for your public inventory and market prices when you use the Bazaar, and to our own site to check for new versions.
+- **Help with testing, if you want to.** One button in the settings packs logs, the record of what Jarvis Link sent and received, recent match recordings and a note about your PC and monitors into an archive on your desktop. The window lists exactly what goes in, and you decide whether to send it.
 
 ## Built to play fair
 
-Jarvis uses Valve's official Game State Integration, public match statistics from OpenDota and STRATZ, and the picture and sound of your own game.
+Jarvis uses Valve's official Game State Integration, public match statistics from OpenDota and STRATZ, the picture and sound of your own game, and a few of the game's own files on your PC, which it only reads (patch notes, hero tips, shop and map data).
 
 **What it never does**
 
