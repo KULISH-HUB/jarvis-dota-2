@@ -11,7 +11,7 @@
 > [!NOTE]
 > **Jarvis is in beta.** Things will break, and some features are still being tuned on real games.
 >
-> **Tell us what you think.** What should be better? What is missing? What should go? [Open an issue](../../issues), or find us on [Discord](https://discord.gg/xDRNshPtt7) and [Telegram](https://t.me/JarvisDota2Bot): every idea helps.
+> **Tell us what you think.** What should be better? What is missing? What should go? [Open an issue](../../issues), or find us on [Discord](https://discord.gg/xDRNshPtt7) and [Telegram](https://t.me/JarvisDota2Bot): every idea helps. News and videos are in our [Telegram channel](https://t.me/JarvisDota2) (in Ukrainian).
 
 <p align="center">
   <b><a href="https://jarvisdota2.com/download">Download the latest version</a></b> · <a href="https://jarvisdota2.com">jarvisdota2.com</a>
