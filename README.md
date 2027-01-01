@@ -143,7 +143,7 @@ Every game you have played, for the last week, month, year or all time, ranked o
 | | |
 |---|---|
 | ![Draft](assets/draft.jpg) | ![Post-game show](assets/postgame.jpg) |
-| **Draft help.** The best picks with a reason you can read, your own Dota hero grid lit among them. Hero statistics only, never information about players. | **The post-game show.** Your team's MVP and its biggest letdown, fair scores for every position, praise and roasts. |
+| **Draft help.** The best picks with a reason you can read, your own Dota hero grid lit among them. Hero statistics only, never information about players. | **The post-game show.** All ten heroes on pedestals: the better someone played, the higher they stand. Press anyone to see why, save it as a picture. |
 
 **A full match review:** open any of the ten players for the chance to win minute by minute, why that score, deaths and kills on the map, gold, wards and items. The review comes from whichever of STRATZ and OpenDota reads the match first; the minute-by-minute chance, maps, gold, wards and items over time come from STRATZ with your token.
 
